@@ -47,4 +47,4 @@ Make sure that the `.close-slackie-mobile` button doesn't actually link to a rea
 ### Hooking it all up 
 Slackie requires one thing for it to work properly. The `href` of the `.mobile-nav-trigger` button must link to the `id` of the mobile nav. Keep that in mind when customizing Slackie. That's all, enjoy your pure css responsive navbar!
 ### Customizing using Sass
-You can easily customize Slackie by changing the various properties in the `_variables.scss` file. Head over to the Getting Started page if you need help setting up your SCSS environment. 
+You can easily customize Slackie by changing the various properties in the `_variables.scss` file. Head over to the Getting Started page if you need help setting up your SCSS environment. Please enable Autoprefix when compiling for full cross browser support. 
