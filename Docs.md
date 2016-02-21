@@ -28,7 +28,7 @@ Both the desktop and the mobile nav are wrapped inside of `nav` tags. A basic na
 	</nav> 
 ```
 ### The Mobile Nav
-The Mobile Nav stands alone and could be place anywhere in your HTML file. It's automaticly hidden on mobile. 
+The Mobile Nav stands alone and could be placed anywhere in your HTML file. It's automaticly hidden on mobile. 
 ```html
 	<nav role='navigation' id="mobile-nav" class="mobile-slackie">
 		<a href="##" class="logo">My Webpage</a>
@@ -45,6 +45,6 @@ The Mobile Nav stands alone and could be place anywhere in your HTML file. It's 
 ```
 Make sure that the `.close-slackie-mobile` button doesn't actually link to a real element. 
 ### Hooking it all up 
-Slackie requires one thing for it to work properly. The `href` of the `mobile-nav-trigger` button must link to the `id` of the mobile nav. Keep that in mind when customizing Slackie. That's all, enjoy your pure css responsive navbar!
+Slackie requires one thing for it to work properly. The `href` of the `.mobile-nav-trigger` button must link to the `id` of the mobile nav. Keep that in mind when customizing Slackie. That's all, enjoy your pure css responsive navbar!
 ### Customizing using Sass
 You can easily customize Slackie by changing the various properties in the `_variables.scss` file. Head over to the Getting Started page if you need help setting up your SCSS environment. 
