@@ -1,5 +1,5 @@
 ## First things first
-Since you want your nav to work on mobile, you'll have to add this meta tag.
+Since you want your nav to work on mobile, you'll have to add this meta tag to the head.
 ```html
 <meta name="viewport" content="width=device-width, initial-scale=1">
 ```
