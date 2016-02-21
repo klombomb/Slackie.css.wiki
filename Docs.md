@@ -28,7 +28,7 @@ Both the desktop and the mobile nav are wrapped inside of `nav` tags. A basic na
 	</nav> 
 ```
 ### The Mobile Nav
-The Mobile Nav stands alone and could be placed anywhere in your HTML file. It's automaticly hidden on mobile. 
+The Mobile Nav stands alone and could be placed anywhere in your HTML file. It's automaticly hidden on desktop. 
 ```html
 	<nav role='navigation' id="mobile-nav" class="mobile-slackie">
 		<a href="##" class="logo">My Webpage</a>
